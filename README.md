@@ -1,6 +1,6 @@
 # Hey, I'm Maksym 👋
 
-Full Stack Developer based in Gdańsk 🇵🇱  
+Full Stack Developer
 Mostly React / Next.js on the frontend and Node.js / NestJS on the backend, with TypeScript everywhere.
 
 This is my personal GitHub — pet projects, experiments and stuff I'm learning. My day-to-day work lives in company repos.
